@@ -3,7 +3,7 @@ import pickle
 import pandas as pd
 
 # Load Model
-with open(r"C:\Users\LENOVO\Downloads\streamlit_california\Linear_Regression_california (1).pkl", "rb") as f:
+with open("Linear_Regression_california (1).pkl", "rb") as f: 
     model = pickle.load(f)
 
 # Page Config
